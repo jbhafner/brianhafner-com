@@ -1,4 +1,4 @@
-<div class="scorecard">
+<div class="scorecard{% if scorecardCompact %} compact{% endif %}">
   <div class="scorecard-head">
     <span class="label">SAMPLE SNAPSHOT</span>
     <span class="scorecard-biz">Northbank Roofing &amp; Sheet Metal · Sacramento, CA</span>
@@ -39,7 +39,9 @@
     <span><i class="key"></i>This business</span>
     <span><i class="key comp"></i>Strongest local competitor on each measure</span>
   </div>
+{% if not scorecardCompact %}
   <p class="scorecard-win"><strong>Quick win, first 30 days:</strong> Replace the footer contact image with real text and add LocalBusiness and Service schema. The site already has the right information; machines just can't read it yet.</p>
+  {% endif %}
   <a href="https://snapshots.brianhafner.com/sample-snapshot-2026/" target="_blank" rel="noopener" class="btn btn-primary">See the full sample&nbsp;Snapshot&nbsp;→</a>
 </div>
 <p class="sample-note">Northbank Roofing is a fictional business, and every number above is invented to show the format. Each score in a real Snapshot comes with a "what this is based on" list sourced from a named tool.</p>

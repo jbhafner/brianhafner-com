@@ -13,14 +13,11 @@ description: "Know exactly how AI sees your brand. I help service businesses get
         <a href="/snapshot/#request" class="btn btn-primary">Get My Free AI Visibility Snapshot</a>
         <a href="/contact/" class="btn btn-secondary">Get Started</a>
       </div>
-      <p style="margin-top:16px; font-size:15px;"><a href="https://snapshots.brianhafner.com/sample-snapshot-2026/" target="_blank" rel="noopener" style="font-weight:700;">See a sample Snapshot →</a></p>
     </div>
     <div class="hero-visual">
-      <div class="sample-panel">
-        <span class="label">AI Overview — sample query</span>
-        <p style="margin-top:12px; color:#fff;">"Who can help my service business get cited by ChatGPT?"</p>
-        <p style="color:rgba(255,255,255,0.7); font-size:13px;">A clear, well-structured answer capsule and consistent entity data are what get a brand quoted in results like this one. That's the work.</p>
-      </div>
+      {% set scorecardCompact = true %}
+      {% include "sample-scorecard.njk" %}
+      {% set scorecardCompact = false %}
     </div>
   </div>
 </section>

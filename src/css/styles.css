@@ -333,6 +333,13 @@ footer.site-footer ul { list-style: none; padding: 0; margin: 0; display: flex; 
 .scorecard-legend .key { display: inline-block; width: 14px; height: 8px; border-radius: 999px; background: var(--coral); margin-right: 8px; vertical-align: middle; }
 .scorecard-legend .key.comp { background: rgba(255,255,255,0.45); }
 .scorecard-win { margin: 20px 0; font-size: 15px; color: rgba(255,255,255,0.9); }
+.scorecard.compact { padding: 24px; }
+.scorecard.compact .score-row { grid-template-columns: 1fr auto; gap: 6px 16px; padding: 12px 0; }
+.scorecard.compact .score-bars { grid-column: 1 / -1; grid-row: 2; }
+.scorecard.compact .score-name small { display: none; }
+.scorecard.compact .score-num { font-size: 18px; display: flex; align-items: baseline; gap: 8px; }
+.scorecard.compact .score-num small { display: inline; white-space: nowrap; }
+.scorecard.compact .btn { margin-top: 20px; }
 @media (max-width: 640px) {
   .score-row { grid-template-columns: 1fr auto; gap: 8px 16px; }
   .score-bars { grid-column: 1 / -1; grid-row: 2; }
