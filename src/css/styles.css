@@ -314,6 +314,30 @@ footer.site-footer ul { list-style: none; padding: 0; margin: 0; display: flex; 
 .takeaway-list { padding-left: 20px; }
 .takeaway-list li { margin-bottom: 12px; }
 
+/* Sample Snapshot scorecard (snapshot pages) */
+.hero-benefits { list-style: none; padding: 0; margin: 20px 0 0; }
+.hero-benefits li { margin-bottom: 8px; padding-left: 26px; position: relative; }
+.hero-benefits li::before { content: "✓"; position: absolute; left: 0; color: var(--coral); font-weight: 800; }
+.scorecard { background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 28px; }
+.scorecard .label { color: var(--coral); font-weight: 700; letter-spacing: 0.08em; font-size: 13px; }
+.scorecard-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.scorecard-biz { font-size: 14px; color: rgba(255,255,255,0.75); }
+.score-row { display: grid; grid-template-columns: 190px 1fr 110px; gap: 20px; align-items: center; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+.score-name { font-weight: 700; }
+.score-name small, .score-num small { display: block; font-weight: 400; font-size: 13px; color: rgba(255,255,255,0.65); }
+.score-num { font-weight: 800; font-size: 20px; text-align: right; }
+.score-bars .bar { height: 8px; border-radius: 999px; background: rgba(255,255,255,0.12); margin: 6px 0; }
+.score-bars .bar span { display: block; height: 100%; border-radius: 999px; background: var(--coral); }
+.score-bars .bar.comp span { background: rgba(255,255,255,0.45); }
+.scorecard-legend { display: flex; flex-wrap: wrap; gap: 20px; font-size: 13px; color: rgba(255,255,255,0.75); margin-top: 14px; }
+.scorecard-legend .key { display: inline-block; width: 14px; height: 8px; border-radius: 999px; background: var(--coral); margin-right: 8px; vertical-align: middle; }
+.scorecard-legend .key.comp { background: rgba(255,255,255,0.45); }
+.scorecard-win { margin: 20px 0; font-size: 15px; color: rgba(255,255,255,0.9); }
+@media (max-width: 640px) {
+  .score-row { grid-template-columns: 1fr auto; gap: 8px 16px; }
+  .score-bars { grid-column: 1 / -1; grid-row: 2; }
+}
+
 /* Mobile */
 @media (max-width: 860px) {
   .hero-grid, .two-col { grid-template-columns: 1fr; }

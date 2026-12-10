@@ -13,56 +13,20 @@ schema:
   serviceType: "AI Visibility Audit"
   areaServed: "US"
 ---
-<section class="hero" style="padding-bottom:0;">
+<section class="hero" style="padding-bottom:40px;">
   <div class="wrap" style="max-width:760px; text-align:center;">
     <span class="eyebrow">Free · Human-reviewed · 3-day turnaround</span>
     <h1>See What ChatGPT Says About Your Business</h1>
     <p class="lead" style="margin-left:auto; margin-right:auto;">Get a free, human-reviewed AI Visibility Snapshot showing whether ChatGPT, Gemini and Google AI Overviews understand, recommend and cite your business — and what to fix.</p>
     <a href="#request" class="btn btn-primary">Get My Free AI Visibility Snapshot</a>
+    <p style="margin-top:16px;"><a href="#sample" style="font-weight:700;">See a sample first ↓</a></p>
   </div>
 </section>
 
-<section class="section-cream">
-  <div class="wrap" style="max-width:700px;">
-    <h2 style="text-align:center;">What a Snapshot looks like</h2>
-    <div class="sample-panel">
-      <span class="label">ENTITY CLARITY SCORE: 6.5 / 10</span>
-      <p style="margin-top:16px;">✓ Organization schema present, missing sameAs links to verified profiles<br>
-      ✗ No Person schema for founder/operator — reduces trust signal for AI models<br>
-      ✓ Answer-capsule paragraph present on homepage<br>
-      ✗ Service pages lack FAQPage schema — a missed citation opportunity<br>
-      → Priority fix: add Person schema + FAQPage markup to top 3 service pages</p>
-    </div>
-    <p class="sample-note" style="text-align:center;">Illustrative example — your Snapshot will reflect your actual site.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap" style="max-width:700px;">
-    <h2 style="text-align:center;">What I evaluate</h2>
-    <ul style="font-size:18px; padding-left:22px; max-width:600px; margin:0 auto;">
-      <li>Whether ChatGPT, Gemini, and Google AI Overviews cite or recommend your business</li>
-      <li>Your entity clarity — how clearly AI can tell who you are and what you do</li>
-      <li>Schema and structured-data gaps that limit AI citation</li>
-      <li>Trust and credibility signals AI models look for before recommending a brand</li>
-      <li>A prioritized, plain-language list of what to fix first</li>
-    </ul>
-  </div>
-</section>
-
-<section class="section-cream">
-  <div class="wrap" style="max-width:700px; display:flex; align-items:center; gap:24px; flex-wrap:wrap;">
-    <img src="/images/brian-hafner-headshot.jpg" alt="Brian Hafner, AI Visibility Consultant" class="avatar-circle" style="width:72px; height:72px; min-width:72px; font-size:24px;">
-    <div>
-      <p style="margin:0 0 8px; font-weight:700; color:var(--navy);">Reviewed personally by Brian Hafner, AI Visibility Consultant</p>
-      <p style="margin:0; font-size:15px;">Google Partner-certified with two decades of data and analytics experience. I personally review every Snapshot — no automated report, no upsell pressure.</p>
-    </div>
-  </div>
-</section>
-
-<section id="request">
+<section id="request" class="section-cream" style="padding-top:48px;">
   <div class="wrap" style="max-width:560px;">
     <h2 style="text-align:center;">Request your free Snapshot</h2>
+    <p style="text-align:center;">Free, with no obligation. Takes about a minute.</p>
     <div class="card">
       <form name="snapshot-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/snapshot/thank-you/">
         <input type="hidden" name="form-name" value="snapshot-request">
@@ -85,7 +49,7 @@ schema:
           <input type="text" id="lp-competitor" name="competitor" placeholder="Business name or website. I'll find others too.">
         </div>
         <div class="form-field">
-          <label for="lp-prompt">What's prompting this request?</label>
+          <label for="lp-prompt">What's prompting this request? (optional)</label>
           <textarea id="lp-prompt" name="prompt" placeholder="A sentence or two is plenty."></textarea>
         </div>
         <button type="submit" class="btn btn-primary btn-block">Get My Free AI Visibility Snapshot</button>
@@ -93,5 +57,49 @@ schema:
       </form>
     </div>
     <p class="last-updated" style="text-align:center; margin-top:16px;">Free. No obligation. Delivered within 3 business days.</p>
+  </div>
+</section>
+
+<section id="sample">
+  <div class="wrap" style="max-width:760px;">
+    <h2 style="text-align:center;">What a Snapshot looks like</h2>
+    {% include "sample-scorecard.njk" %}
+  </div>
+</section>
+
+<section class="section-cream">
+  <div class="wrap" style="max-width:700px;">
+    <h2 style="text-align:center;">What you get</h2>
+    <ul style="font-size:18px; padding-left:22px; max-width:600px; margin:0 auto;">
+      <li>Four scores from 0 to 10: AI Visibility, Content Clarity, Trust &amp; Authority, and Technical Readiness</li>
+      <li>Each score benchmarked against a local competitor, with the evidence behind it</li>
+      <li>A plain-language summary of what's holding you back</li>
+      <li>A phased action plan — quick wins first</li>
+      <li>Your own private web page to keep and share with your team</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:700px; display:flex; align-items:center; gap:24px; flex-wrap:wrap;">
+    <img src="/images/brian-hafner-headshot.jpg" alt="Brian Hafner, AI Visibility Consultant" class="avatar-circle" style="width:72px; height:72px; min-width:72px; font-size:24px;">
+    <div style="flex:1; min-width:260px;">
+      <p style="margin:0 0 8px; font-weight:700; color:var(--navy);">Reviewed personally by Brian Hafner, AI Visibility Consultant</p>
+      <p style="margin:0; font-size:15px;">Google Partner-certified with two decades of data and analytics experience. I personally review every Snapshot — no automated report, no upsell pressure. If you'd like help with the fixes afterward, the GEO Retainer starts at $1,500/month, month-to-month.</p>
+    </div>
+  </div>
+  <div class="wrap" style="max-width:700px; margin-top:32px;">
+    <div class="quote-block">
+      "Brian's tracking gave us a clear picture of our ROI for the first time, and because of that clarity, we've been able to increase our ad spend with real confidence — and it's showing in our revenue."
+      <div class="quote-attr">— Kelly Cameron, CFO, Planet Apparel (Lead-to-Revenue Tracking client)</div>
+    </div>
+  </div>
+</section>
+
+<section class="section-navy">
+  <div class="wrap" style="text-align:center;">
+    <h2>See where you stand in AI search.</h2>
+    <p style="max-width:560px; margin:0 auto 28px;">Free, human-reviewed, and delivered in 3 business days.</p>
+    <a href="#request" class="btn btn-primary">Get My Free AI Visibility Snapshot</a>
   </div>
 </section>

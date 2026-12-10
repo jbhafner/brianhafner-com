@@ -3,103 +3,25 @@ layout: base.njk
 title: "AI Visibility Snapshot — See How AI Sees Your Brand | Brian Hafner"
 description: "Get a free, human-reviewed AI Visibility audit. See how ChatGPT, Gemini, and Google AI Overviews understand your brand — with a clear list of fixes. Delivered in 3 business days."
 ---
-<section class="hero" style="padding-bottom:64px;">
+<section class="hero" style="padding-bottom:40px;">
     <div class="wrap" style="max-width:760px;">
-      <span class="eyebrow">Free · Human-reviewed</span>
+      <span class="eyebrow">Free · Human-reviewed · 3-day turnaround</span>
       <h1>Know exactly how AI sees your brand.</h1>
       <p class="lead">A free, human-reviewed audit of how ChatGPT, Gemini, and Google AI Overviews currently describe — or fail to mention — your business. Delivered in 3 business days.</p>
-      <a href="#request" class="btn btn-primary">Request your Snapshot</a>
-    </div>
-  </section>
-
-  <section class="section-cream">
-    <div class="wrap">
-      <h2>What you get</h2>
-      <ul style="max-width:700px; font-size:18px; padding-left:22px;">
-        <li>A citation audit across major AI answer engines</li>
-        <li>An entity clarity score for your brand</li>
-        <li>A schema and structured-data gap analysis</li>
-        <li>A prioritized, plain-language list of recommendations</li>
-        <li>Clear next steps — no jargon, no upsell pressure</li>
+      <ul class="hero-benefits">
+        <li><strong>See where you stand</strong> — four scores, each compared with a named local competitor</li>
+        <li><strong>Know what to fix first</strong> — a phased plan, quick wins first</li>
+        <li><strong>Keep it and share it</strong> — your own private web page to send to your team or web developer</li>
       </ul>
+      <p style="margin-top:24px;"><a href="#request" class="btn btn-primary">Request your Snapshot</a>
+      <a href="#sample" style="margin-left:16px; font-weight:700;">See a sample first ↓</a></p>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <h2>What a Snapshot looks like</h2>
-      <p style="max-width:700px;">Every Snapshot follows the same structure, so the excerpt below is illustrative rather than a specific client's real report.</p>
-      <div class="sample-panel">
-        <span class="label">ENTITY CLARITY SCORE: 6.5 / 10</span>
-        <p style="margin-top:16px;">✓ Organization schema present, missing sameAs links to verified profiles<br>
-        ✗ No Person schema for founder/operator — reduces trust signal for AI models<br>
-        ✓ Answer-capsule paragraph present on homepage<br>
-        ✗ Service pages lack FAQPage schema — a missed citation opportunity<br>
-        → Priority fix: add Person schema + FAQPage markup to top 3 service pages</p>
-      </div>
-      <p class="sample-note">Illustrative example — your Snapshot will reflect your actual site.</p>
-    </div>
-  </section>
-
-  <section class="section-cream">
-    <div class="wrap">
-      <h2>How it works</h2>
-      <div class="steps">
-        <div class="card">
-          <div class="step-num">1</div>
-          <h3>Submit your URL</h3>
-          <p>Fill out the short form below with your site and a note on what prompted the request.</p>
-        </div>
-        <div class="card">
-          <div class="step-num">2</div>
-          <h3>We audit</h3>
-          <p>I personally run your site through the same citation, entity, and schema checks every Snapshot uses.</p>
-        </div>
-        <div class="card">
-          <div class="step-num">3</div>
-          <h3>You receive your report</h3>
-          <p>Delivered within 3 business days, with a prioritized list of fixes.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>Who it's for</h2>
-      <p style="max-width:700px;">Service businesses — consultants, agencies, custom-order shops, professional services — who suspect (or already know) that AI answer engines aren't citing them the way they should, and want a clear, evidence-based starting point rather than a generic SEO audit.</p>
-    </div>
-  </section>
-
-  <section class="section-cream">
-    <div class="wrap">
-      <h2>Frequently asked questions</h2>
-      <div class="faq-item">
-        <h3>What's included?</h3>
-        <p>A citation audit across major AI answer engines, an entity clarity score, a schema and structured-data gap analysis, and a prioritized list of recommendations.</p>
-      </div>
-      <div class="faq-item">
-        <h3>How long does it take?</h3>
-        <p>3 business days from request to delivery.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Do you re-audit later?</h3>
-        <p>Yes — re-audits are available, and are included as part of the ongoing GEO Retainer service.</p>
-      </div>
-      <div class="faq-item">
-        <h3>What does it cost?</h3>
-        <p>The AI Visibility Snapshot is free.</p>
-      </div>
-      <div class="faq-item">
-        <h3>Who is Brian?</h3>
-        <p>Brian Hafner is an AI Visibility consultant based in San Diego who personally reviews every Snapshot. <a href="/about/">More about Brian →</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section id="request">
+  <section id="request" class="section-cream" style="padding-top:48px;">
     <div class="wrap" style="max-width:640px;">
       <h2>Request your Snapshot</h2>
+      <p>Free, with no obligation. Takes about a minute.</p>
       <div class="card">
         <form name="snapshot-request" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/snapshot/thank-you/">
           <input type="hidden" name="form-name" value="snapshot-request">
@@ -122,7 +44,7 @@ description: "Get a free, human-reviewed AI Visibility audit. See how ChatGPT, G
             <input type="text" id="sn-competitor" name="competitor" placeholder="Business name or website. I'll find others too.">
           </div>
           <div class="form-field">
-            <label for="sn-prompt">What's prompting this request?</label>
+            <label for="sn-prompt">What's prompting this request? (optional)</label>
             <textarea id="sn-prompt" name="prompt" placeholder="A sentence or two is plenty."></textarea>
           </div>
           <button type="submit" class="btn btn-primary btn-block">Request your Snapshot</button>
@@ -132,9 +54,125 @@ description: "Get a free, human-reviewed AI Visibility audit. See how ChatGPT, G
     </div>
   </section>
 
+  <section id="sample">
+    <div class="wrap" style="max-width:760px;">
+      <h2>What a Snapshot looks like</h2>
+      <p>Every Snapshot uses the same format: four scores from 0 to 10, each benchmarked against a local competitor, a plain-language summary, and a phased action plan. Here's the scorecard from a sample.</p>
+      {% include "sample-scorecard.njk" %}
+    </div>
+  </section>
+
+  <section class="section-cream">
+    <div class="wrap">
+      <h2>What you get</h2>
+      <ul style="max-width:700px; font-size:18px; padding-left:22px;">
+        <li><strong>Four scores (0–10):</strong> AI Visibility, Content Clarity, Trust &amp; Authority, and Technical Readiness</li>
+        <li><strong>A competitor benchmark</strong> on each score, so you can see the size of the gap, not just a number</li>
+        <li><strong>The evidence behind every score</strong> — a "what this is based on" list for each one</li>
+        <li><strong>A phased action plan</strong> — quick wins for the first 30 days, then the 30–90 day work</li>
+        <li><strong>A private web page</strong> you keep and can share — no PDF attachments to dig up later</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>Submit your URL</h3>
+          <p>Fill out the <a href="#request">short form</a> with your site and, if you like, a competitor and a note on what prompted the request.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>I audit</h3>
+          <p>I personally run your site through the same citation, entity, and schema checks every Snapshot uses.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>You receive your report</h3>
+          <p>Delivered within 3 business days, with a prioritized list of fixes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-cream">
+    <div class="wrap" style="max-width:760px;">
+      <h2>What clients say about working with Brian</h2>
+      <div class="quote-block">
+        "Brian's tracking gave us a clear picture of our ROI for the first time, and because of that clarity, we've been able to increase our ad spend with real confidence — and it's showing in our revenue."
+        <div class="quote-attr">— Kelly Cameron, CFO, Planet Apparel (Lead-to-Revenue Tracking client)</div>
+      </div>
+      <p><a href="/case-studies/planet-apparel/">Read the Planet Apparel case study →</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Who it's for</h2>
+      <p style="max-width:700px;">Service businesses — consultants, agencies, custom-order shops, professional services — who suspect (or already know) that AI answer engines aren't citing them the way they should, and want a clear, evidence-based starting point rather than a generic SEO audit.</p>
+    </div>
+  </section>
+
+  <section class="section-cream">
+    <div class="wrap">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-item">
+        <h3>What's included?</h3>
+        <p>Four scores from 0 to 10 (AI Visibility, Content Clarity, Trust &amp; Authority, and Technical Readiness), each benchmarked against a local competitor and backed by a list of what it's based on, plus a plain-language summary and a phased action plan.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is an AI visibility score?</h3>
+        <p>It's a 0–10 measure of how often AI search names your business when someone asks for what you do, where you do it. In a Snapshot it's based on your appearances in Google AI Overviews and in the search results those answers draw from, compared with a named competitor. 0–4 is a major gap, 5–6 is partial, and 7–10 is strong.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is entity clarity, and why does it matter?</h3>
+        <p>Entity clarity is how easily an AI system can tell exactly who you are, what you do, and where — from a consistent business name, address, and phone number, structured data (schema) on your site, and profiles that agree with each other. AI tools are cautious about naming a business they can't pin down, so unclear entities get left out of answers. <a href="/entity-focused-content-educating-the-machine/">More on entity-focused content →</a></p>
+      </div>
+      <div class="faq-item">
+        <h3>How is AI visibility different from SEO?</h3>
+        <p>SEO is about ranking a page in a list of links. AI visibility is about whether an AI answer names your business at all. They overlap — AI answers draw on the same search index, so SEO is the foundation — but being named also depends on specific, machine-readable answers on your site and trust signals like recent reviews. <a href="/why-ai-visibility-is-the-new-seo/">Why AI visibility is the new SEO →</a></p>
+      </div>
+      <div class="faq-item">
+        <h3>How long does it take?</h3>
+        <p>3 business days from request to delivery.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What does it cost?</h3>
+        <p>The AI Visibility Snapshot is free, with no obligation.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What happens after the Snapshot?</h3>
+        <p>You keep the report and the action plan whether or not we work together — many of the quick wins are things your team or web developer can handle. If you'd like me to do the work, the <a href="/services/">GEO Retainer</a> starts at $1,500 per month, month-to-month with no long-term contract, and includes re-checking your scores as fixes go live.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Who is Brian?</h3>
+        <p>Brian Hafner is an AI Visibility consultant based in San Diego who personally reviews every Snapshot. <a href="/about/">More about Brian →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap" style="max-width:760px;">
+      <h2>Related reading</h2>
+      <ul class="takeaway-list">
+        <li><a href="/why-ai-visibility-is-the-new-seo/">Why AI Visibility is the New SEO</a></li>
+        <li><a href="/schema-structured-data-for-2026/">Schema &amp; Structured Data for 2026: How to Make Your Location and Services Machine-Readable</a></li>
+        <li><a href="/ai-strategy-for-local-service-businesses/">AI Strategy for Local Service Businesses</a></li>
+        <li><a href="/entity-focused-content-educating-the-machine/">Entity-Focused Content: Educating the Machine</a></li>
+        <li><a href="/services/">GEO Retainer and Lead-to-Revenue Tracking services</a></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="section-navy">
     <div class="wrap" style="text-align:center;">
-      <p style="font-size:16px;">Brian Hafner, the human behind the Snapshot → <a href="/about/" style="color:var(--coral); font-weight:700;">About Brian</a></p>
+      <h2>See how AI currently sees your brand.</h2>
+      <p style="max-width:560px; margin:0 auto 28px;">Free, human-reviewed, and delivered in 3 business days.</p>
+      <a href="#request" class="btn btn-primary">Request your Snapshot</a>
+      <p style="font-size:16px; margin-top:24px;">Brian Hafner, the human behind the Snapshot → <a href="/about/" style="color:var(--coral); font-weight:700;">About Brian</a></p>
     </div>
   </section>
 
@@ -143,12 +181,24 @@ description: "Get a free, human-reviewed AI Visibility audit. See how ChatGPT, G
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Service",
+      "name": "AI Visibility Snapshot",
+      "description": "A free, human-reviewed audit scoring how AI search sees a business on four measures, each benchmarked against a local competitor, with a phased action plan.",
+      "provider": { "@id": "https://brianhafner.com/#organization" },
+      "serviceType": "AI Visibility Audit",
+      "areaServed": "US",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "What's included in the Snapshot?", "acceptedAnswer": { "@type": "Answer", "text": "A citation audit across major AI answer engines, an entity clarity score, a schema and structured-data gap analysis, and a prioritized list of recommendations." } },
+        { "@type": "Question", "name": "What's included in the Snapshot?", "acceptedAnswer": { "@type": "Answer", "text": "Four scores from 0 to 10 (AI Visibility, Content Clarity, Trust & Authority, and Technical Readiness), each benchmarked against a local competitor and backed by a list of what it's based on, plus a plain-language summary and a phased action plan." } },
+        { "@type": "Question", "name": "What is an AI visibility score?", "acceptedAnswer": { "@type": "Answer", "text": "It's a 0–10 measure of how often AI search names your business when someone asks for what you do, where you do it. In a Snapshot it's based on your appearances in Google AI Overviews and in the search results those answers draw from, compared with a named competitor. 0–4 is a major gap, 5–6 is partial, and 7–10 is strong." } },
+        { "@type": "Question", "name": "What is entity clarity, and why does it matter?", "acceptedAnswer": { "@type": "Answer", "text": "Entity clarity is how easily an AI system can tell exactly who you are, what you do, and where — from a consistent business name, address, and phone number, structured data (schema) on your site, and profiles that agree with each other. AI tools are cautious about naming a business they can't pin down, so unclear entities get left out of answers." } },
+        { "@type": "Question", "name": "How is AI visibility different from SEO?", "acceptedAnswer": { "@type": "Answer", "text": "SEO is about ranking a page in a list of links. AI visibility is about whether an AI answer names your business at all. They overlap — AI answers draw on the same search index, so SEO is the foundation — but being named also depends on specific, machine-readable answers on your site and trust signals like recent reviews." } },
         { "@type": "Question", "name": "How long does it take?", "acceptedAnswer": { "@type": "Answer", "text": "3 business days from request to delivery." } },
-        { "@type": "Question", "name": "Do you re-audit later?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — re-audits are available, and are included as part of the ongoing GEO Retainer service." } },
-        { "@type": "Question", "name": "What does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "The AI Visibility Snapshot is free." } },
+        { "@type": "Question", "name": "What does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "The AI Visibility Snapshot is free, with no obligation." } },
+        { "@type": "Question", "name": "What happens after the Snapshot?", "acceptedAnswer": { "@type": "Answer", "text": "You keep the report and the action plan whether or not we work together — many of the quick wins are things your team or web developer can handle. If you'd like Brian to do the work, the GEO Retainer starts at $1,500 per month, month-to-month with no long-term contract, and includes re-checking your scores as fixes go live." } },
         { "@type": "Question", "name": "Who is Brian?", "acceptedAnswer": { "@type": "Answer", "text": "Brian Hafner is an AI Visibility consultant based in San Diego who personally reviews every Snapshot." } }
       ]
     },
