@@ -2,6 +2,8 @@ backend:
   name: git-gateway
   branch: main
 
+publish_mode: editorial_workflow
+
 # Where uploaded images live in the repo, and the public URL prefix Eleventy serves them at.
 media_folder: "src/images/uploads"
 public_folder: "/images/uploads"
